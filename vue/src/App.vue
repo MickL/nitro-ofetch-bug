@@ -31,6 +31,8 @@ onMounted(async () => {
 </script>
 
 <template>
+  This should be 401: <br />
+
   <pre v-if="data">{{ data }}</pre>
   <pre v-if="error">{{ error }}</pre>
 </template>
